@@ -1,0 +1,70 @@
+PS5 KBM Bridge - Third-Party Open-Source Software Licenses & Notices
+====================================================================
+
+PS5 KBM Bridge itself is proprietary software:
+  Copyright (c) 2026 ACHOMI707. All Rights Reserved.
+  See LICENSE for full terms.
+
+PS5 KBM Bridge integrates or ships alongside the following third-party
+open-source projects. Each component remains subject to its own license:
+
+--------------------------------------------------------------------
+1. streetpea/chiaki-ng (Bundled Unmodified External Binary)
+--------------------------------------------------------------------
+License  : GNU Affero General Public License v3.0 (AGPL-3.0)
+Upstream : https://github.com/streetpea/chiaki-ng
+Usage    : Bundled strictly unmodified as a separate external executable
+           inside .\chiaki-ng\chiaki.exe and launched as an independent
+           OS process. PS5 KBM Bridge does NOT link against chiaki-ng
+           libraries or modify chiaki-ng source code.
+Source   : Corresponding complete source code for chiaki-ng is publicly
+           available at https://github.com/streetpea/chiaki-ng.
+
+--------------------------------------------------------------------
+2. Nefarius / ViGEmBus Driver (Bundled Offline Installer on Windows)
+--------------------------------------------------------------------
+License  : BSD-3-Clause License
+Upstream : https://github.com/nefarius/ViGEmBus
+Usage    : Kernel-mode Virtual Gamepad Emulation Bus driver required on
+           Windows to expose a Virtual DualShock 4 controller.
+
+--------------------------------------------------------------------
+3. vgamepad (Windows) & python-evdev (Linux)
+--------------------------------------------------------------------
+vgamepad : MIT License (https://github.com/yannbouteiller/vgamepad)
+evdev    : Revised BSD License (https://github.com/gvalkov/python-evdev)
+Usage    : Virtual DualShock 4 emulation on Windows (ViGEmClient) and
+           native Linux kernel /dev/uinput controller & input capture.
+
+--------------------------------------------------------------------
+4. RapidOCR (rapidocr-onnxruntime) & ONNX Runtime
+--------------------------------------------------------------------
+License  : Apache License 2.0 (RapidOCR) / MIT License (ONNX Runtime)
+Upstream : https://github.com/RapidAI/RapidOCR
+Usage    : Lazy-loaded local offline optical character recognition
+           powering optional Auto-Detect Game switching without cloud
+           uploads.
+
+--------------------------------------------------------------------
+5. OpenCV (opencv-python-headless)
+--------------------------------------------------------------------
+License  : Apache License 2.0
+Upstream : https://github.com/opencv/opencv
+Usage    : Lazy-loaded local multi-scale template & edge matching
+           powering the optional F4 PlayStation Button Prompt Badges.
+
+--------------------------------------------------------------------
+6. CustomTkinter
+--------------------------------------------------------------------
+License  : MIT License
+Upstream : https://github.com/TomSchimansky/CustomTkinter
+Usage    : Modern dark-themed Tkinter UI widgets for the Control Panel.
+
+--------------------------------------------------------------------
+7. Additional Open-Source Python Libraries
+--------------------------------------------------------------------
+- Pillow (PIL) : HPND / MIT-CMU License (https://python-pillow.org)
+- NumPy        : BSD-3-Clause License (https://numpy.org)
+- psutil       : BSD-3-Clause License (https://github.com/giampaolo/psutil)
+- mss          : MIT License (https://github.com/BoboTiG/python-mss)
+- PyObjC       : MIT License (optional macOS Quartz/AppKit integration)
