@@ -1,0 +1,38 @@
+PS5 KBM Bridge - Proprietary Software License
+Copyright (c) 2026 ACHOMI707. All Rights Reserved.
+
+1. Ownership
+PS5 KBM Bridge, including its Python source code, compiled PS5_KBM_Bridge.exe
+application binary, CustomTkinter desktop UI, cross-platform backend layer,
+game profile matrix, brand emblems (assets/logo.ico, assets/logo.png,
+assets/logo_small.png), and documentation, is the exclusive intellectual
+property of ACHOMI707.
+
+2. Permitted Use
+You are granted a personal, non-exclusive, non-transferable license to
+install and run unmodified copies of PS5 KBM Bridge for personal,
+non-commercial gameplay use.
+
+3. Restrictions
+Without prior written permission from ACHOMI707, you may NOT:
+  (a) Remove, alter, obscure, or bypass any copyright notice, creator
+      attribution, brand logo, Windows PE version metadata, or ownership
+      integrity seal inside PS5 KBM Bridge.
+  (b) Rebrand, redistribute commercially, resell, or claim authorship of
+      PS5 KBM Bridge or derivative builds thereof.
+  (c) Decompile, patch, or modify the executable to strip creator credits.
+
+4. Separate Third-Party Software
+Portable and USB releases may distribute unmodified third-party open-source
+software as separate external binaries (including streetpea/chiaki-ng under
+GNU AGPL-3.0 in .\chiaki-ng\ and Nefarius ViGEmBus under BSD-3-Clause in
+Drivers\ViGEmBus_Setup.exe) and open-source Python/native libraries. Those
+third-party components remain governed solely by their respective licenses,
+as documented in THIRD_PARTY_LICENSES.txt.
+
+5. Disclaimer of Warranty
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM USE OF THIS SOFTWARE.
